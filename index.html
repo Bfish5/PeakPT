@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- GLOBAL META -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>P.E.A.K. Physical Therapy & Performance Training | Concierge PT in Howard County, MD</title>
+  <meta name="description" content="Concierge physical therapy and performance training in Howard County, Maryland. One-on-one sessions with Dr. Kristan Fish in your home, gym, or office.">
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue-deep: #0b2543;
+      --blue: #1c6ed4;
+      --blue-soft: #e6f1ff;
+      --teal: #00c2a2;
+      --accent: #ffb400;
+      --bg: #f5f7fb;
+      --white: #ffffff;
+      --gray: #7a869a;
+      --gray-dark: #1f2933;
+      --shadow-soft: 0 14px 35px rgba(6, 32, 75, 0.25);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+      --transition-fast: 0.2s ease-in-out;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f6f9ff 0%, #f5f7fb 40%, #ffffff 100%);
+      color: var(--gray-dark);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    @media (min-width: 992px) {
+      section {
+        padding: 5rem 0;
+      }
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 37, 67, 0.96);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      color: var(--white);
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 20% 0, #e6f1ff 0, #1c6ed4 40%, #0b2543 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.4);
+    }
+
+    .brand-text-main {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-text-sub {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      opacity: 0.75;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: #d0ddf8;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -0.25rem;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #00c2a2, #ffb400);
+      transition: width var(--transition-fast);
+    }
+
+    .nav-links a:hover::after {
+      width: 18px;
+    }
+
+    .nav-cta {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .nav-phone {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0.1rem;
+      color: #f9fbff;
+      font-size: 0.8rem;
+    }
+
+    .nav-phone span {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      opacity: 0.85;
+    }
+
+    .nav-phone a {
+      font-size: 0.96rem;
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.8rem 1.5rem;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), color var(--transition-fast), opacity var(--transition-fast);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00c2a2, #1c6ed4);
+      color: #f9fafb;
+      box-shadow: 0 12px 30px rgba(13, 148, 136, 0.6);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 36px rgba(13, 148, 136, 0.75);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      color: #e2e8f0;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-1px);
+    }
+
+    @media (min-width: 880px) {
+      .nav-links {
+        display: flex;
+      }
+      .nav-cta {
+        display: flex;
+      }
+    }
+
+    /* HERO */
+
+    #home {
+      padding-top: 3.4rem;
+      background: radial-gradient(circle at top left, #e6f1ff 0, #f5f7fb 45%, #ffffff 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 2.6rem;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      font-weight: 700;
+      color: var(--blue);
+      background: rgba(230, 241, 255, 0.9);
+      padding: 0.4rem 1rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(46, 144, 240, 0.3);
+      margin-bottom: 1rem;
+    }
+
+    .eyebrow-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: conic-gradient(from 120deg, #00c2a2, #1c6ed4, #ffb400, #00c2a2);
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      line-height: 1.1;
+      color: var(--blue-deep);
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 3rem;
+      }
+    }
+
+    .hero-title span {
+      color: var(--blue);
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: var(--gray);
+      max-width: 34rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-subtitle strong {
+      color: var(--gray-dark);
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #334155;
+    }
+
+    .badge-pill {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #00c2a2;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-note {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    .hero-note strong {
+      color: var(--gray-dark);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4rem;
+      font-size: 0.86rem;
+      color: var(--gray);
+    }
+
+    .hero-meta strong {
+      display: block;
+      color: var(--gray-dark);
+      font-size: 0.9rem;
+    }
+
+    /* HERO RIGHT */
+
+    .hero-right {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .hero-image-wrap {
+      border-radius: 26px;
+      overflow: hidden;
+      background: radial-gradient(circle at 10% 0, #e6f1ff 0, #a5c7ff 35%, #0b2543 100%);
+      padding: 0.4rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-image {
+      border-radius: 22px;
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top right, #1c6ed4 0, #0b2543 40%, #020617 100%);
+      border-radius: 26px;
+      padding: 1.8rem;
+      color: #e2e8f0;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: -40%;
+      background: radial-gradient(circle at 10% -20%, rgba(255, 255, 255, 0.18) 0, transparent 45%);
+      pointer-events: none;
+    }
+
+    .hero-card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-card-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .hero-card-sub {
+      font-size: 0.85rem;
+      opacity: 0.85;
+      margin-bottom: 1rem;
+    }
+
+    .hero-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.4rem;
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.84rem;
+    }
+
+    .hero-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-check {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(15, 118, 178, 0.5);
+      border: 1px solid rgba(191, 219, 254, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+    }
+
+    .hero-card-phone {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fefcbf;
+      margin-bottom: 0.3rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-card-phone span {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #bbf7d0;
+    }
+
+    .hero-tagline {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      opacity: 0.9;
+    }
+
+    /* SECTION HEADERS */
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 2.4rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .section-title {
+      font-size: 1.8rem;
+      color: var(--blue-deep);
+      font-weight: 800;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--gray);
+      max-width: 34rem;
+    }
+
+    /* PEAK DIFFERENCE */
+
+    #difference {
+      background: #ffffff;
+    }
+
+    .peak-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 880px) {
+      .peak-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      }
+    }
+
+    .peak-text {
+      font-size: 0.95rem;
+      color: var(--gray);
+    }
+
+    .peak-text p {
+      margin-top: 0;
+      margin-bottom: 0.9rem;
+    }
+
+    .peak-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.3rem 0 0;
+      display: grid;
+      gap: 0.6rem;
+    }
+
+    .peak-list li {
+      display: flex;
+      gap: 0.6rem;
+      align-items: flex-start;
+    }
+
+    .peak-letter {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: rgba(28, 110, 212, 0.08);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: var(--blue);
+      flex-shrink: 0;
+      margin-top: 0.05rem;
+    }
+
+    .peak-card-grid {
+      display: grid;
+      gap: 1rem;
+    }
+
+    @media (min-width: 600px) {
+      .peak-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .peak-card {
+      background: linear-gradient(145deg, #0b2543, #1c6ed4);
+      border-radius: 18px;
+      padding: 1.1rem 1.2rem;
+      color: #e2e8f0;
+      font-size: 0.86rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .peak-card strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 0.35rem;
+      color: #f9fafb;
+    }
+
+    /* SERVICES OVERVIEW */
+
+    #services {
+      background: linear-gradient(180deg, #ffffff 0%, #f6f9ff 100%);
+    }
+
+    .services-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .service-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 1.4rem 1.3rem 1.3rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .service-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 14px;
+      background: radial-gradient(circle at 20% 0, #00c2a2 0, #1c6ed4 45%, #0b2543 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.05rem;
+      color: #f9fafb;
+    }
+
+    .service-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #111827;
+    }
+
+    .service-body {
+      font-size: 0.9rem;
+      color: var(--gray);
+      flex: 1;
+    }
+
+    .service-meta {
+      margin-top: 0.6rem;
+      font-size: 0.78rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .pill {
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--radius-pill);
+      background: #e6f1ff;
+      border: 1px solid rgba(37, 99, 235, 0.2);
+      font-size: 0.76rem;
+      color: var(--blue);
+    }
+
+    /* PERFORMANCE SECTION */
+
+    #performance {
+      background: #ffffff;
+    }
+
+    .performance-grid {
+      display: grid;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .performance-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      }
+    }
+
+    .performance-card {
+      background: radial-gradient(circle at top left, #e6f1ff 0, #ffffff 40%);
+      border-radius: 22px;
+      border: 1px solid #dbe5f5;
+      padding: 1.6rem;
+      box-shadow: var(--shadow-soft);
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    .performance-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: var(--radius-pill);
+      background: #022c22;
+      color: #bbf7d0;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
+    .performance-tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+    }
+
+    /* HOW IT WORKS */
+
+    #how-it-works {
+      background: #ffffff;
+    }
+
+    .steps-grid {
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .step-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 1.4rem;
+      border: 1px solid #e2e8f0;
+      box-shadow: var(--shadow-soft);
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    .step-number {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: #0b2543;
+      color: #e5f2ff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .step-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--gray-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    /* ABOUT DR FISH */
+
+    #about {
+      background: linear-gradient(135deg, #f0f4ff 0%, #ffffff 56%, #f5f7fb 100%);
+    }
+
+    .about-grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      }
+    }
+
+    .about-card {
+      background: #ffffff;
+      border-radius: 22px;
+      border: 1px solid #dbe6f5;
+      padding: 1.7rem;
+      box-shadow: var(--shadow-soft);
+      font-size: 0.94rem;
+      color: var(--gray);
+    }
+
+    .about-card h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+      color: #0b2543;
+    }
+
+    .about-meta {
+      margin-top: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    .about-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.7rem;
+    }
+
+    .about-badge {
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-pill);
+      background: #0b2543;
+      color: #e5f2ff;
+      font-size: 0.76rem;
+      font-weight: 600;
+    }
+
+    /* TESTIMONIALS */
+
+    #testimonials {
+      background: linear-gradient(135deg, #0b2543 0%, #1c6ed4 40%, #020617 100%);
+      color: #e5edff;
+    }
+
+    .testimonials-header .section-eyebrow {
+      color: #a5d8ff;
+    }
+
+    .testimonials-header .section-title {
+      color: #ffffff;
+    }
+
+    .testimonials-header .section-subtitle {
+      color: #c7d7ff;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .testimonial-card {
+      background: rgba(3, 7, 18, 0.8);
+      border-radius: 20px;
+      padding: 1.4rem 1.3rem;
+      border: 1px solid rgba(148, 163, 184, 0.55);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .testimonial-stars {
+      color: #facc15;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .testimonial-name {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: #e5edff;
+    }
+
+    .testimonial-tag {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #a5b4fc;
+    }
+
+    /* CONTACT */
+
+    #contact {
+      background: #ffffff;
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media (min-width: 880px) {
+      .contact-grid {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      }
+    }
+
+    .contact-card {
+      background: #ffffff;
+      border-radius: 22px;
+      border: 1px solid #e2e8f0;
+      box-shadow: var(--shadow-soft);
+      padding: 1.8rem 1.7rem 1.6rem;
+      font-size: 0.95rem;
+      color: var(--gray);
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-strong {
+      font-weight: 700;
+      color: var(--gray-dark);
+    }
+
+    .contact-row {
+      margin-bottom: 0.9rem;
+    }
+
+    .contact-info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.3rem 0 0;
+      font-size: 0.9rem;
+      color: var(--gray);
+    }
+
+    .contact-info-list li {
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-cta {
+      margin-top: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+    }
+
+    .contact-note {
+      font-size: 0.85rem;
+      color: var(--gray);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: #020617;
+      color: #cbd5f5;
+      padding: 1.6rem 0 1.8rem;
+      margin-top: auto;
+      font-size: 0.83rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .footer-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .footer-tag {
+      padding: 0.25rem 0.65rem;
+      border-radius: var(--radius-pill);
+      background: rgba(30, 64, 175, 0.4);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: #e5edff;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">
+          <div class="brand-mark">P</div>
+          <div>
+            <div class="brand-text-main">P.E.A.K.</div>
+            <div class="brand-text-sub">Physical Therapy & Performance</div>
+          </div>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#difference">The P.E.A.K. Difference</a>
+          <a href="#services">Services</a>
+          <a href="#performance">Performance Training</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#about">Dr. Fish</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="nav-cta">
+          <div class="nav-phone">
+            <span>Call / Text</span>
+            <a href="tel:12018738406">(201) 873-8406</a>
+          </div>
+          <a href="#contact" class="btn btn-ghost">Request Consultation</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section id="home">
+        <div class="container">
+          <div class="hero-grid">
+            <div>
+              <div class="eyebrow">
+                <span class="eyebrow-dot"></span>
+                Concierge Physical Therapy in Howard County, MD
+              </div>
+              <h1 class="hero-title">
+                Stay Active, Strong &amp; Pain-Free<br />
+                with <span>One-on-One Concierge PT</span>.
+              </h1>
+              <p class="hero-subtitle">
+                P.E.A.K. Physical Therapy &amp; Performance Training helps active adults,
+                athletes, and motivated movers in Central Maryland stay fit, healthy, and mobile
+                <strong>without relying on endless meds, injections, or surgery.</strong>
+              </p>
+
+              <div class="hero-badges">
+                <div class="badge">
+                  <span class="badge-pill"></span>
+                  Doctor of Physical Therapy &amp; Performance Coach
+                </div>
+                <div class="badge">
+                  <span class="badge-pill"></span>
+                  One Client at a Time — No Techs, No Crowded Clinics
+                </div>
+                <div class="badge">
+                  <span class="badge-pill"></span>
+                  Mobile &amp; Concierge Care in Your Home, Office, or Gym
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Request a Free 10-Minute Call</a>
+                <a href="#how-it-works" class="btn btn-ghost">How Concierge PT Works</a>
+              </div>
+
+              <div class="hero-note">
+                Prefer to call directly? Reach Dr. Fish at
+                <strong><a href="tel:12018738406">(201) 873-8406</a></strong>.
+              </div>
+
+              <div class="hero-meta" aria-label="Highlights">
+                <div>
+                  <strong>Concierge model</strong>
+                  Longer one-on-one sessions designed around your goals, not insurance time limits.
+                </div>
+                <div>
+                  <strong>Performance driven</strong>
+                  Blend of rehab + training to get you back to what you love — and beyond.
+                </div>
+                <div>
+                  <strong>Mobile practice</strong>
+                  Serving Dayton &amp; greater Howard County in the spaces where you live, work, and train.
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <!-- HERO IMAGE -->
+              <div class="hero-image-wrap">
+                <!-- Replace src with your own hosted image path if desired -->
+                <img src="images/pt-under-sink-example.jpg" alt="Physical therapist working one-on-one with a client in a home setting" class="hero-image">
+              </div>
+
+              <!-- HERO CARD -->
+              <aside class="hero-card" aria-label="Quick concierge PT facts">
+                <div class="hero-card-inner">
+                  <div class="hero-card-title">What Makes P.E.A.K. Different?</div>
+                  <p class="hero-card-sub">
+                    No waiting room. No rushed visits. Just focused time with a Doctor of Physical Therapy
+                    who knows your body, your goals, and your sport.
+                  </p>
+                  <ul class="hero-list">
+                    <li>
+                      <div class="hero-check">✓</div>
+                      <span>One-on-one sessions with Dr. Kristan Fish — never passed to an aide or tech.</span>
+                    </li>
+                    <li>
+                      <div class="hero-check">✓</div>
+                      <span>Custom programs for pain, injury recovery, and high-level performance.</span>
+                    </li>
+                    <li>
+                      <div class="hero-check">✓</div>
+                      <span>Mobile concierge care — we come to you in Howard County &amp; surrounding areas.</span>
+                    </li>
+                  </ul>
+                  <a href="tel:12018738406" class="hero-card-phone">
+                    <span>Call / Text</span> (201) 873-8406
+                  </a>
+                  <div class="hero-tagline">Reach your personal P.E.A.K. — on your schedule.</div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- P.E.A.K. DIFFERENCE -->
+      <section id="difference">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">The P.E.A.K. Difference</div>
+            <h2 class="section-title">More than Physical Therapy. A Partner in Your Performance.</h2>
+            <p class="section-subtitle">
+              P.E.A.K. stands for Personalized treatment, Exceptional care, Attention to detail, and Knowledge &amp; experience.
+              It’s not just a name — it’s the standard.
+            </p>
+          </header>
+
+          <div class="peak-grid">
+            <div class="peak-text">
+              <p>
+                This concierge practice was built for people who never want to settle for “good enough.”
+                Whether you’re rehabbing after surgery, fighting a nagging injury, or chasing a new PR,
+                you deserve care that’s as driven as you are.
+              </p>
+              <p>
+                Every session is one-on-one with <strong>Dr. Kristan L. Fish, PT, DPT, CPT</strong> —
+                a Doctor of Physical Therapy, certified personal trainer, and former Johns Hopkins
+                Neuroscience Team Coordinator. Your plan is built around what matters most to you:
+                moving, feeling, and performing at your peak.
+              </p>
+
+              <ul class="peak-list">
+                <li>
+                  <div class="peak-letter">P</div>
+                  <div><strong>Personalized treatment</strong> tailored to your body, your sport, and your schedule.</div>
+                </li>
+                <li>
+                  <div class="peak-letter">E</div>
+                  <div><strong>Exceptional care</strong> with uninterrupted one-on-one attention start to finish.</div>
+                </li>
+                <li>
+                  <div class="peak-letter">A</div>
+                  <div><strong>Attention to detail</strong> in movement, recovery, lifestyle, and performance metrics.</div>
+                </li>
+                <li>
+                  <div class="peak-letter">K</div>
+                  <div><strong>Knowledge &amp; experience</strong> from years of hospital, orthopedic, neuro, and performance work.</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="peak-card-grid" aria-label="Quick benefits">
+              <div class="peak-card">
+                <strong>Concierge, Mobile &amp; Hybrid Care</strong>
+                Sessions in your home, office, gym, or virtually — no commute, no crowded clinic, just focused work.
+              </div>
+              <div class="peak-card">
+                <strong>Rehab Meets Performance</strong>
+                You’ll move beyond just “pain-free” into stronger, faster, more confident performance for sport and life.
+              </div>
+              <div class="peak-card">
+                <strong>Time to Go Deeper</strong>
+                Longer visits mean time to assess, treat, coach, and educate — not just rush through your exercises.
+              </div>
+              <div class="peak-card">
+                <strong>Aligned with Your Goals</strong>
+                Every decision flows from what you want to do: run, lift, ski, play with your kids, or simply move without fear.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Services</div>
+            <h2 class="section-title">Physical Therapy &amp; Performance Services</h2>
+            <p class="section-subtitle">
+              Targeted, one-on-one care to get you out of pain, keep you moving, and push your performance — all without feeling like a number in a busy clinic.
+            </p>
+          </header>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon">🏃‍♀️</div>
+              <h3 class="service-title">Orthopedic &amp; Sports PT</h3>
+              <p class="service-body">
+                For active adults and athletes dealing with joint, tendon, or muscle pain. From running injuries and shoulder issues
+                to low back pain, you’ll get a full-body plan that looks beyond the painful spot.
+              </p>
+              <div class="service-meta">
+                <span class="pill">Return to sport safely</span>
+                <span>ACL · ankle · shoulder · spine</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">🏡</div>
+              <h3 class="service-title">In-Home Concierge PT</h3>
+              <p class="service-body">
+                High-level physical therapy brought to your living room, office, or home gym. Ideal for busy professionals,
+                parents, or anyone who values privacy and convenience.
+              </p>
+              <div class="service-meta">
+                <span class="pill">Howard County, MD</span>
+                <span>No waiting room ever</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">🦴</div>
+              <h3 class="service-title">Post-Surgical &amp; Return-to-Play</h3>
+              <p class="service-body">
+                Bridge the gap from surgery to full performance with a tailored progression that rebuilds strength, mobility,
+                and confidence — from daily tasks back to competition.
+              </p>
+              <div class="service-meta">
+                <span class="pill">Custom progression</span>
+                <span>ACL · rotator cuff · spine</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">🧠</div>
+              <h3 class="service-title">Neurologic &amp; Complex Cases</h3>
+              <p class="service-body">
+                Experience from a Johns Hopkins Neuroscience background informs care for clients with more complex medical or neurologic histories
+                who still want to move and live at a high level.
+              </p>
+              <div class="service-meta">
+                <span class="pill">Hospital-level insight</span>
+                <span>Neuro · oncology · cardiac</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">💪</div>
+              <h3 class="service-title">Performance &amp; Strength Training</h3>
+              <p class="service-body">
+                Integrated strength and conditioning to build durable, powerful movers. Ideal for athletes, weekend warriors,
+                and anyone who wants expert coaching layered onto rock-solid PT knowledge.
+              </p>
+              <div class="service-meta">
+                <span class="pill">PT + CPT</span>
+                <span>Year-round programming</span>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <div class="service-icon">💻</div>
+              <h3 class="service-title">Virtual &amp; Hybrid Care</h3>
+              <p class="service-body">
+                Video sessions and hybrid models for form checks, progressions, and accountability — perfect for busy schedules
+                or clients traveling but wanting to stay on track.
+              </p>
+              <div class="service-meta">
+                <span class="pill">Flexible follow-ups</span>
+                <span>Anywhere in Maryland</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERFORMANCE TRAINING -->
+      <section id="performance">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Performance Training</div>
+            <h2 class="section-title">Train Like an Athlete, with a Doctor of Physical Therapy in Your Corner.</h2>
+            <p class="section-subtitle">
+              When rehab blends seamlessly into performance training, you don’t just get back to baseline — you exceed it.
+            </p>
+          </header>
+
+          <div class="performance-grid">
+            <div class="performance-card">
+              <div class="performance-tag">
+                <span class="performance-tag-dot"></span>
+                Built for high performers, not generic workouts
+              </div>
+              <p>
+                Performance training at P.E.A.K. is designed for people who want more than a cookie-cutter gym routine.
+                You’ll get a plan created by a DPT and certified personal trainer who understands biomechanics, load
+                management, and what it takes to perform at a high level without breaking down.
+              </p>
+              <p>
+                Programming may include strength and power work, mobility and tissue capacity training, conditioning,
+                speed and agility, and recovery strategies — all individualized to your sport, experience, and equipment.
+              </p>
+              <p>
+                Because you’re working with the same professional who can also evaluate and treat pain, every session walks
+                the line between pushing performance and protecting long-term health.
+              </p>
+              <p style="margin-top:0.9rem;">
+                <strong>Great fit for:</strong> runners, field &amp; court athletes, lifters, tactical professionals, active parents,
+                and anyone who wants their body to support their goals for the long haul.
+              </p>
+            </div>
+
+            <div>
+              <div class="about-card">
+                <h3>Sample Performance Goals</h3>
+                <ul style="padding-left:1.1rem;margin:0.4rem 0 0;font-size:.9rem;color:var(--gray);">
+                  <li>Return to competitive sport after injury — stronger than before.</li>
+                  <li>Build a resilient, athletic body for your 30s, 40s, 50s and beyond.</li>
+                  <li>Prepare for an event (race, tournament, trip, season) without breaking down.</li>
+                  <li>Upgrade your home or gym routine with expert eyes on technique and progression.</li>
+                </ul>
+                <p style="margin-top:0.8rem;">
+                  Performance coaching can be layered onto PT sessions or exist as a stand-alone service once you’re pain-free.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section id="how-it-works">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">How It Works</div>
+            <h2 class="section-title">Concierge PT in Three Simple Steps</h2>
+            <p class="section-subtitle">
+              No portals, no waiting list, no assembly-line visits. Just a clear path from first call to your personal peak.
+            </p>
+          </header>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-number">1</div>
+              <div class="step-title">Free 10-Minute Phone Consultation</div>
+              <p>
+                Talk directly with Dr. Fish about your goals, history, and questions. Together you’ll decide if concierge PT or performance
+                training is the right fit and outline a starting plan.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-number">2</div>
+              <div class="step-title">Comprehensive Evaluation</div>
+              <p>
+                During your first session — in your home, office, gym, or virtually — you’ll get a detailed assessment of movement,
+                strength, mobility, and lifestyle factors so your plan is truly customized.
+              </p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-number">3</div>
+              <div class="step-title">1:1 Sessions &amp; Progress Tracking</div>
+              <p>
+                You’ll work one-on-one with Dr. Fish each visit, progressing through a mix of hands-on care, targeted exercise,
+                and performance coaching designed to get you where you want to go.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT DR FISH -->
+      <section id="about">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Meet Dr. Fish</div>
+            <h2 class="section-title">Kristan L. Fish, PT, DPT, CPT</h2>
+            <p class="section-subtitle">
+              Founder, owner, and your personal physical therapist and performance coach.
+            </p>
+          </header>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Clinical &amp; Performance Background</h3>
+              <p>
+                Dr. Kristan Fish founded P.E.A.K. Physical Therapy &amp; Performance Training to give clients the level of care she wanted
+                for her own family: highly skilled, individualized, and unconstrained by traditional clinic limitations.
+              </p>
+              <p>
+                She earned her Doctor of Physical Therapy degree from the University of Maryland and has over a decade of experience
+                treating patients across orthopedic, neurologic, cardiac, oncology, and surgical populations. Her work as Neuroscience
+                Team Coordinator at The Johns Hopkins Hospital included caring for complex cases and helping develop advanced programs and protocols.
+              </p>
+              <p>
+                As a NASM Certified Personal Trainer, she brings a performance lens to every plan — helping clients move past “injury rehab”
+                into stronger, smarter training for the long term.
+              </p>
+
+              <div class="about-meta">
+                <strong>Education &amp; Roles Highlights</strong>
+                <ul style="padding-left:1.1rem;margin:0.3rem 0 0;font-size:.9rem;">
+                  <li>Doctor of Physical Therapy, University of Maryland</li>
+                  <li>B.S. in Kinesiology, University of Maryland College Park</li>
+                  <li>Former Neuroscience Team Coordinator, Johns Hopkins Hospital</li>
+                  <li>NASM Certified Personal Trainer</li>
+                  <li>Experience advising graduate-level PT students and producing educational fitness content</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <div class="about-card">
+                <h3>When She’s Not Treating Patients</h3>
+                <p>
+                  Dr. Fish lives in Dayton, Maryland with her family and Golden Retriever. She enjoys staying active,
+                  cooking, fishing, traveling, and cheering on her sons in sports.
+                </p>
+                <p>
+                  Most of all, she loves helping people rediscover what their bodies are capable of — from walking without pain
+                  to competing at the highest level they choose.
+                </p>
+                <div class="about-badge-row">
+                  <span class="about-badge">Concierge PT</span>
+                  <span class="about-badge">Performance Training</span>
+                  <span class="about-badge">Howard County, MD</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS (SAMPLE LAYOUT – ADD REAL REVIEWS AS YOU COLLECT THEM) -->
+      <section id="testimonials">
+        <div class="container">
+          <header class="section-header testimonials-header">
+            <div class="section-eyebrow">Client Stories</div>
+            <h2 class="section-title">What Clients Say About Working with P.E.A.K.</h2>
+            <p class="section-subtitle">
+              These are examples of how clients often describe concierge PT and performance coaching with a dedicated DPT.
+              Replace with your own testimonials as you gather them.
+            </p>
+          </header>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <div class="testimonial-name">Active Runner, 40s</div>
+              <div class="testimonial-tag">Return to running</div>
+              <p>
+                “I’d been dealing with knee pain for years. After working with Dr. Fish, I not only got back to running,
+                I set a new PR — without feeling broken after every race.”
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <div class="testimonial-name">Busy Professional &amp; Parent</div>
+              <div class="testimonial-tag">In-home concierge PT</div>
+              <p>
+                “She came to my home before work, evaluated everything, and built a plan that fit my life.
+                I never sat in a waiting room or felt rushed. It was a completely different experience.”
+              </p>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="testimonial-stars">★★★★★</div>
+              <div class="testimonial-name">Post-Surgical Athlete</div>
+              <div class="testimonial-tag">Post-op &amp; performance</div>
+              <p>
+                “Rehab didn’t stop when the pain went away. We kept going until I felt strong, explosive,
+                and confident on the field again. The performance piece made all the difference.”
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="container">
+          <header class="section-header">
+            <div class="section-eyebrow">Contact</div>
+            <h2 class="section-title">Ready to Talk About Your Goals?</h2>
+            <p class="section-subtitle">
+              The easiest way to get started is a brief phone conversation directly with Dr. Fish.
+              Share what’s going on, ask questions, and see if concierge PT or performance coaching is the right next step.
+            </p>
+          </header>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-row">
+                <div class="contact-label">Call / Text</div>
+                <p class="contact-strong">
+                  <a href="tel:12018738406">(201) 873-8406</a>
+                </p>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Email</div>
+                <p>
+                  <a href="mailto:Kristan.Fish@peakphysicaltherapyandperformancetraining.com">
+                    Kristan.Fish@peakphysicaltherapyandperformancetraining.com
+                  </a>
+                </p>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Service Area</div>
+                <ul class="contact-info-list">
+                  <li>Mobile practice based in Dayton, MD 21036</li>
+                  <li>Serving Howard County and nearby Central Maryland communities</li>
+                  <li>In-home, on-site, and virtual options available</li>
+                </ul>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Hours</div>
+                <p>
+                  By appointment, with flexible early-morning and evening availability to fit your schedule.
+                </p>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-label">Great for You If…</div>
+                <ul class="contact-info-list">
+                  <li>You’re active — or want to be — and pain is getting in the way.</li>
+                  <li>You’re frustrated with short, generic clinic visits.</li>
+                  <li>You value personalized, one-on-one care in a private setting.</li>
+                </ul>
+              </div>
+
+              <div class="contact-cta">
+                <a href="tel:12018738406" class="btn btn-primary">Call / Text Now</a>
+                <div class="contact-note">
+                  Leave a brief message or text if you reach voicemail — your call will be returned as soon as possible.
+                </div>
+              </div>
+            </div>
+
+            <div class="about-card">
+              <h3>What to Have Ready for Your Call</h3>
+              <ul class="contact-info-list">
+                <li>What activities or daily tasks are currently limited or painful.</li>
+                <li>Any recent imaging, diagnoses, or surgeries (if applicable).</li>
+                <li>Your top 1–3 goals — from “play on the floor with my kids” to “qualify for my next race.”</li>
+              </ul>
+              <p style="margin-top:0.8rem;">
+                From there, you and Dr. Fish will decide together on the best starting point —
+                whether that’s a comprehensive evaluation, a few targeted visits, or a performance-focused plan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <strong>P.E.A.K. Physical Therapy &amp; Performance Training</strong><br />
+          Mobile concierge practice based in Dayton, MD 21036 · Serving Howard County &amp; Central Maryland<br />
+          📞 <a href="tel:12018738406">(201) 873-8406</a> ·
+          ✉️ <a href="mailto:Kristan.Fish@peakphysicaltherapyandperformancetraining.com">Email Dr. Fish</a>
+        </div>
+        <div class="footer-tags">
+          <span class="footer-tag">Concierge Physical Therapy</span>
+          <span class="footer-tag">One-on-One Care</span>
+          <span class="footer-tag">Rehab + Performance</span>
+          <span class="footer-tag">Howard County, MD</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
